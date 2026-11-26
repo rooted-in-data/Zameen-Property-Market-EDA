@@ -1,13 +1,13 @@
-# 🏢 Pakistan Real Estate Market Analysis (Zameen.com EDA)
+#  Pakistan Real Estate Market Analysis (Zameen.com EDA)
 
-## 📌 Project Overview
+##  Project Overview
 An end-to-end Exploratory Data Analysis (EDA) of **18,255 property listings** across Pakistan scraped from Zameen.com[cite: 23]. This project cleans raw, inconsistent real estate data and uncovers pricing trends, area valuations, and property distributions across major Pakistani cities to support data-driven real estate investment decisions[cite: 23].
 
 **Tools & Libraries:** Python, Pandas, NumPy, Matplotlib, Seaborn, Difflib (Google Colab)[cite: 23]
 
 ---
 
-## 🧹 Data Cleaning & Feature Engineering Pipeline
+##  Data Cleaning & Feature Engineering Pipeline
 * **Dimensionality & Deduplication:** Filtered 43 empty columns down to 16 active attributes and removed 156 exact duplicate records[cite: 23].
 * **Missing Value Imputation:** Dropped 8 rows missing core pricing/area fields; imputed `Bedrooms` and `Bathrooms` using property-type medians, and standardized missing auxiliary features (`Parking Spaces`, `Servant Quarters`, `Store Rooms`)[cite: 23].
 * **Text & Unit Standardization:**
@@ -19,7 +19,7 @@ An end-to-end Exploratory Data Analysis (EDA) of **18,255 property listings** ac
 
 ---
 
-## 📊 Key Visual Insights
+##  Key Visual Insights
 
 ### 1. Median Price per Sq. Ft. Across Top Cities (For Sale)
 ![Median Price per Sq Ft](3_city_price_per_sqft_barplot.png)
